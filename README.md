@@ -15,8 +15,10 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 <img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
 
 ## Design / RTL Program
+<img width="1920" height="1080" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/ee94932b-c8e1-4d57-9428-5446ea44a816" />
 
 ## Testbench Program
+<img width="1920" height="1080" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/eae3de01-c372-4999-9226-4a73aa2a6c67" />
 
 
 
@@ -78,29 +80,9 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
+<img width="1920" height="1080" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/017e3d5d-b7b6-42e8-afaa-c999092c78df" />
 
 
-## Viva-Voce Questions
-
-●	What is the difference between a latch and a flip-flop?
-
-●	Why is the D flip-flop also called a 'delay' element?
-
-●	How is a T flip-flop derived from a JK flip-flop?
-
-●	What is the characteristic equation of a T flip-flop, and what does it mean when T = 1?
-
-●	What is the difference between synchronous and asynchronous reset? Which one is used here?
-
-●	Why is posedge used in the sensitivity list, and what does 'posedge clk or posedge rst' achieve?
-
-●	What is the purpose of a Verilog testbench?
-
-●	Why is a VCD file generated, and what does $dumpvars(0, tb) do?
-
-●	How would you construct a T flip-flop using a D flip-flop and an XOR gate?
-
-●	How can a chain of T flip-flops be used to build an asynchronous binary counter?
 
 ## Result
 

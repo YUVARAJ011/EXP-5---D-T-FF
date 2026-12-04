@@ -15,12 +15,11 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 <img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
 
 ## Design / RTL Program
-<img width="1920" height="1080" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/ee94932b-c8e1-4d57-9428-5446ea44a816" />
+<img width="1920" height="1080" alt="Screenshot (36)" src="https://github.com/user-attachments/assets/a4a28bd6-fc83-4a67-8d8f-7e075e6fdb6c" />
+
 
 ## Testbench Program
-<img width="1920" height="1080" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/eae3de01-c372-4999-9226-4a73aa2a6c67" />
-
-
+<img width="1920" height="1080" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/587da339-2b02-4ec3-adfe-0931eeea49fb" />
 
 ## Truth Table
 
@@ -80,7 +79,7 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
-<img width="1920" height="1080" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/017e3d5d-b7b6-42e8-afaa-c999092c78df" />
+<img width="1920" height="1080" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/5f9442eb-8901-4e8b-af4e-1c43f5791d4f" />
 
 
 
